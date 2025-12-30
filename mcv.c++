@@ -9,7 +9,7 @@ int main(){
     cout<<"Ingrese el numero de Demandas (max "<<100<<"): ";
     cin>>cols;
 
-    if(filas<0||columnas<0){
+    if(filas<0||cols<0){
         cout<<"Error: Digite valores positivos para las ofertas y las demandas"<<endl;
         return 1;
     }
